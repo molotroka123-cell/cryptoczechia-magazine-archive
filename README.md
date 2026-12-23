@@ -18,7 +18,7 @@ Read the interactive 30-page flipbook online or download the A4 print-ready PDF:
 - **Part III · Field Directory & 2026–2027 Compliance Calendar.**
 
 ### Official Free Tools
-- [Czech MiCA CASP Register](https://cryptoczechia.com/licensed-crypto-services-czech-republic/)
-- [Czech Crypto Tax Calculator](https://cryptoczechia.com/czech-crypto-tax-calculator/)
-- [Live Bitcoin Price in CZK](https://cryptoczechia.com/bitcoin-price-czk/)
+- [Czech MiCA CASP Register](https://cryptoczechia.com/licensed-crypto-providers/)
+- [Czech Crypto Tax Calculator](https://cryptoczechia.com/crypto-tax-calculator/)
+- [Live Bitcoin Price in CZK](https://cryptoczechia.com/bitcoin-price/)
 - [Telegram @crypto_czechi](https://t.me/crypto_czechi)
